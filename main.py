@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
 
-app = FastAPI(tittle="Facturacion POS API")
+app = FastAPI(title="Facturacion POS API")
 
 class FacturaCreate(BaseModel):
   cliente: str
